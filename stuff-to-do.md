@@ -1,1 +1,1 @@
-* go2 has a custom jinja filter called "html_content" that turns \n into <br> which is used for band descriptions and stuff where people wanted to use html styling. Maybe consider moving to md or something anyway.
+* go2 has a custom jinja filter called "html_content" that turns \n into <br> which is used for band descriptions and stuff where people wanted to use html styling. Maybe consider moving to md or something anyway. For now used the django 'linebreaksbr' - make sure that works right
