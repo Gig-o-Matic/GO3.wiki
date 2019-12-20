@@ -2,3 +2,4 @@
 * band_info when making google maps link subs in a "+" for every space. consider using split/join filter - make sure it works: {{the_band.hometown.split|join:'+'}}
 * band_info dealing with odd-length section lists
 * replaced all .key.urlsafe() with just .id
+* member_info "truefalse.html" thing
