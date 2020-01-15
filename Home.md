@@ -4,4 +4,5 @@ Welcome to the GO3 wiki!
 
 Stuff I ran into getting this set up...
 
-when can't find mysqlclient: conda install mysqlclient
+* when can't find mysqlclient: conda install mysqlclient
+* [Completely reset django db](https://simpleisbetterthancomplex.com/tutorial/2016/07/26/how-to-reset-migrations.html)
