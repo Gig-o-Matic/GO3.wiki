@@ -8,3 +8,5 @@ Stuff I ran into getting this set up...
 * [Completely reset django db](https://simpleisbetterthancomplex.com/tutorial/2016/07/26/how-to-reset-migrations.html)
 
 [[hosting]]
+
+[Getting stuff out of gae](http://gbayer.com/big-data/app-engine-datastore-how-to-efficiently-export-your-data/)
