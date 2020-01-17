@@ -10,3 +10,5 @@ Stuff I ran into getting this set up...
 [[hosting]]
 
 [Getting stuff out of gae](http://gbayer.com/big-data/app-engine-datastore-how-to-efficiently-export-your-data/)
+
+[calendar feeds](https://github.com/jazzband/django-ical)
