@@ -4,3 +4,7 @@
 * replaced all .key.urlsafe() with just .id
 * member_info "truefalse.html" thing
 * tranlation strings - UK version had a different time_format which appears in the gig edit page. Probably a cleaner way to do that.
+
+
+Features to consider dropping:
+* "public" calendar feeds for bands
