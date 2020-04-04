@@ -12,3 +12,5 @@ Stuff I ran into getting this set up...
 [Getting stuff out of gae](http://gbayer.com/big-data/app-engine-datastore-how-to-efficiently-export-your-data/)
 
 [calendar feeds](https://github.com/jazzband/django-ical) and [caching feeds](https://twigstechtips.blogspot.com/2011/04/django-caching-rss-feed-objects.html)
+
+[[3rd party components]]
