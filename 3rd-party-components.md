@@ -1,1 +1,1 @@
-[datetime picker](https://tarruda.github.io/bootstrap-datetimepicker/)
+[datetime picker](https://www.jqueryscript.net/time-clock/Date-Time-Picker-Bootstrap-4.html)
