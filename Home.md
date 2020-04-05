@@ -14,3 +14,5 @@ Stuff I ran into getting this set up...
 [calendar feeds](https://github.com/jazzband/django-ical) and [caching feeds](https://twigstechtips.blogspot.com/2011/04/django-caching-rss-feed-objects.html)
 
 [[3rd party components]]
+
+[[i18n]]
