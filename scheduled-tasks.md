@@ -1,6 +1,7 @@
 These are the tasks that should be scheduled:
 
 * member.tasks.update_all_calfeeds
+* band.tasks.update_all_calfeeds
 * gig.tasks.delete_old_trashed_gigs
 * gig.tasks.archive_old_gigs
 
