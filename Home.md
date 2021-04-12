@@ -17,4 +17,4 @@ Stuff I ran into getting this set up...
 
 [[scheduled tasks]]
 
-[[move data from g2]]
+[[move data from go2]]
