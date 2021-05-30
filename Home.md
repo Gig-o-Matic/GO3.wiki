@@ -18,3 +18,5 @@ Stuff I ran into getting this set up...
 [[scheduled tasks]]
 
 [[move data from go2]]
+
+[[unicode]] for emoji in strings
