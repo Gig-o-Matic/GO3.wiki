@@ -15,6 +15,8 @@ Stuff I ran into getting this set up...
 
 [[3rd party components]]
 
+[[Deployment]]
+
 [[scheduled tasks]]
 
 [[move data from go2]]
