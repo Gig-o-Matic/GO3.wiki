@@ -1,0 +1,1 @@
+Don't forget the SECRET_KEY in settings.py
