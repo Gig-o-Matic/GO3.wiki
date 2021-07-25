@@ -22,3 +22,5 @@ Stuff I ran into getting this set up...
 [[move data from go2]]
 
 [[unicode]] for emoji in strings
+
+[[namecheap hosting]]
