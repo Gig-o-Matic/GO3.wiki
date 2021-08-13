@@ -15,7 +15,7 @@ Stuff I ran into getting this set up...
 
 [[3rd party components]]
 
-[[Deployment]]
+[[Deployment Planning]]
 
 [[scheduled tasks]]
 
