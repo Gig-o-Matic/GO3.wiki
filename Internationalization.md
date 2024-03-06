@@ -23,14 +23,16 @@ The third line is the translated string. Because we haven't told the system what
 
 If you look in the django.po files for the other languages, you'll find that they also have entries for the new string and they also don't have translations. So let's make the Italian messages.po (in locale/it/LC_MESSAGES/django.po) show something else. In that file, find the msgid "testing-ing-ing" and make it look like this:
 
-#: templates/registration/login.html:12
-msgid "testing-ing-ing"
-msgstr "Ciao!"
+    #: templates/registration/login.html:12
+    msgid "testing-ing-ing"
+    msgstr "Ciao!"
 
 So now when we look at the template you've been editing, it should say "Ciao!" where it used to say "test-ing-ing" - but before it can do that, we must "compile" the messages. You'll have to do this whenever you update the django.po files.
 
 `django-admin compilemessages`
 
 This will update the *django.mo* files that are sitting in the directories with the *django.po* files and are what django actually uses to find the strings it displays. Now when you look at the template you'll see "testing-ing-ing" but if you switch the language to Italian (it's in your profile) you'll see "Ciao!"
+
+When you check this into git, technically you only need the django.po files since they just get compiled into the django.mo files but I just check them all in. Just make sure the .mo files represent the most recent updates to the .po files - if they get out of sync the wrong strings will display and it'll be hard to debug.
 
 That's it. There are advanced topics like adding a language and accessing translated strings from inside the code, but those aren't needed very often and you can ready about them in the django docs!
