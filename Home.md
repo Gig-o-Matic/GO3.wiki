@@ -24,3 +24,5 @@ Stuff I ran into getting this set up...
 [[unicode]] for emoji in strings
 
 [[namecheap hosting]]
+
+[[internationalization]]
