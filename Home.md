@@ -6,6 +6,7 @@ Stuff I ran into getting this set up...
 
 * when can't find mysqlclient: conda install mysqlclient
 * [Completely reset django db](https://simpleisbetterthancomplex.com/tutorial/2016/07/26/how-to-reset-migrations.html)
+* Things I can never remember how to do: [[Development Stuff]]
 
 [[hosting]]
 
