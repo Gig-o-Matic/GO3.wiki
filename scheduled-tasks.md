@@ -6,5 +6,6 @@ These are the tasks that should be scheduled:
 * gig.tasks.archive_old_gigs
 * gig.tasks.send_snooze_reminders
 * stats.tasks.collect_band_stats
+* gig.tasks.alert_watchers
 
 
