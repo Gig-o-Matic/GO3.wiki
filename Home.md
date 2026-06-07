@@ -27,3 +27,5 @@ Stuff I ran into getting this set up...
 [[namecheap hosting]]
 
 [[internationalization]]
+
+[[moving to Django 6 & Bootstrap 5]]
